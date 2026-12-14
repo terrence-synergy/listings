@@ -460,6 +460,9 @@ input[type=range]{width:100%;margin:20px 0 6px;accent-color:var(--eerie);height:
 .mtable{margin-top:16px}.mtable table{min-width:560px}
 @media (max-width:620px){.mpanel{padding:18px}.mrow--hl{margin:0 -18px;padding:12px 18px}.mrow__t{font-size:15px}.mrow__v{font-size:19px}}
 @media print{.mpanel,.mrow--hl,.arr{-webkit-print-color-adjust:exact;print-color-adjust:exact}.mpanel{break-inside:avoid}}
+
+.chart--bare{background:none!important;border:0;padding:0;margin-top:18px}
+@media (max-width:620px){.chart--bare{padding:0}}
 </style>
 </head>
 <body>
@@ -535,22 +538,19 @@ input[type=range]{width:100%;margin:20px 0 6px;accent-color:var(--eerie);height:
         
         
         <div class="mdeltas"><p><i class="arr arr--down">▼</i><b>7.2%</b> homes for sale vs November 2025</p><p><i class="arr arr--down">▼</i><b>9.9%</b> sales vs November 2025</p><p><i class="arr arr--down">▼</i><b>10.8%</b> homes for sale vs October</p><p><i class="arr arr--down">▼</i><b>20.2%</b> sales vs October</p></div>
-        <div class="mrows">
-          <div class="mrow"><div class="mrow__t">November 2024<span>21,818 for sale · 5,875 sold</span></div><div class="mrow__bar"><i style="width:74%"></i></div><div class="mrow__v">3.7</div></div>
+        <div class="chart chart--bare"><p class="chart__t">GTA new listings against sales by month, 2026</p><svg viewBox="0 0 760 300" role="img" aria-label="Monthly counts"><line class="gridline" x1="70" x2="736" y1="266.0" y2="266.0"/><text class="axis" x="62" y="270.0" text-anchor="end">0</text><line class="gridline" x1="70" x2="736" y1="225.3" y2="225.3"/><text class="axis" x="62" y="229.3" text-anchor="end">3,000</text><line class="gridline" x1="70" x2="736" y1="184.7" y2="184.7"/><text class="axis" x="62" y="188.7" text-anchor="end">6,000</text><line class="gridline" x1="70" x2="736" y1="144.0" y2="144.0"/><text class="axis" x="62" y="148.0" text-anchor="end">9,000</text><line class="gridline" x1="70" x2="736" y1="103.3" y2="103.3"/><text class="axis" x="62" y="107.3" text-anchor="end">12,000</text><line class="gridline" x1="70" x2="736" y1="62.7" y2="62.7"/><text class="axis" x="62" y="66.7" text-anchor="end">15,000</text><line class="gridline" x1="70" x2="736" y1="22.0" y2="22.0"/><text class="axis" x="62" y="26.0" text-anchor="end">18,000</text><path d="M70.0,120.0 L136.6,120.9 L203.2,70.2 L269.8,34.2 L336.4,26.1 L403.0,31.7 L469.6,69.7 L536.2,102.3 L602.8,42.3 L669.4,73.9 L736.0,127.6 L736.0,205.4 L669.4,190.0 L602.8,197.7 L536.2,197.4 L469.6,184.7 L403.0,174.2 L336.4,176.8 L269.8,185.4 L203.2,197.7 L136.6,213.6 L70.0,224.2 Z" fill="var(--tiffany)" opacity=".28"/><path d="M70.0,120.0 L136.6,120.9 L203.2,70.2 L269.8,34.2 L336.4,26.1 L403.0,31.7 L469.6,69.7 L536.2,102.3 L602.8,42.3 L669.4,73.9 L736.0,127.6" fill="none" stroke="var(--verdigris)" stroke-width="2.5"/><path d="M70.0,224.2 L136.6,213.6 L203.2,197.7 L269.8,185.4 L336.4,176.8 L403.0,174.2 L469.6,184.7 L536.2,197.4 L602.8,197.7 L669.4,190.0 L736.0,205.4" fill="none" stroke="var(--lilac)" stroke-width="2.5"/><circle r="4" cx="336.4" cy="26.1" fill="var(--verdigris)"/><circle r="4" cx="336.4" cy="176.8" fill="var(--lilac)"/><text class="vlabel" x="336.4" y="16.1" text-anchor="middle">17,698</text><text class="vlabel" x="336.4" y="194.8" text-anchor="middle">6,583</text><circle r="4" cx="736.0" cy="127.6" fill="var(--verdigris)"/><circle r="4" cx="736.0" cy="205.4" fill="var(--lilac)"/><text class="vlabel" x="730.0" y="117.6" text-anchor="end">10,207</text><text class="vlabel" x="730.0" y="223.4" text-anchor="end">4,471</text><text class="axis" x="70.0" y="284" text-anchor="middle">Jan</text><text class="axis" x="269.8" y="284" text-anchor="middle">Apr</text><text class="axis" x="469.6" y="284" text-anchor="middle">Jul</text><text class="axis" x="669.4" y="284" text-anchor="middle">Oct</text><line x1="70" x2="736" y1="266.0" y2="266.0" stroke="#252525" stroke-width="1.5"/></svg>
+          <div class="legend"><span><i class="sw sw1"></i>New listings — 17,698 in May, 10,207 in November</span><span><i class="sw sw2"></i>Sales — 6,583 in May, 4,471 in November</span></div></div>
         
-          <div class="mrow"><div class="mrow__t">November 2025<span>24,121 for sale · 4,963 sold</span></div><div class="mrow__bar"><i style="width:97%"></i></div><div class="mrow__v">4.9</div></div>
-        
-          <div class="mrow mrow--hl"><div class="mrow__t">November 2026<span>22,396 for sale · 4,471 sold</span></div><div class="mrow__bar"><i style="width:100%"></i></div><div class="mrow__v">5.0</div></div>
-        </div>
         <div class="tbl-wrap mtable"><table><thead><tr><th>GTA, all home types</th><th class="num">Sales</th><th class="num">New listings</th><th class="num">Homes for sale</th><th class="num">For sale per sale</th></tr></thead><tbody>
           <tr><td>October 2024</td><td class="num">6,658</td><td class="num">15,328</td><td class="num">24,481</td><td class="num">3.7</td></tr><tr><td>October 2025</td><td class="num">6,083</td><td class="num">16,080</td><td class="num">27,899</td><td class="num">4.6</td></tr><tr><td>October 2026</td><td class="num">5,603</td><td class="num">14,173</td><td class="num">25,098</td><td class="num">4.5</td></tr><tr><td>November 2024</td><td class="num">5,875</td><td class="num">11,592</td><td class="num">21,818</td><td class="num">3.7</td></tr><tr><td>November 2025</td><td class="num">4,963</td><td class="num">11,141</td><td class="num">24,121</td><td class="num">4.9</td></tr><tr class="subject"><td>November 2026</td><td class="num">4,471</td><td class="num">10,207</td><td class="num">22,396</td><td class="num">5.0</td></tr>
         </tbody></table></div>
-        <p class="chart__take"><b>What it shows.</b> Supply is not up. There are fewer homes for sale than a year ago and fewer than a month ago, and fewer new listings are arriving. Sales fell slightly faster, so the balance barely moved: five homes for sale per sale against 4.9 last November. The real shift came a year earlier, between 2024 and 2025, when supply rose 10.6% and sales fell 15.5%.</p>
-        <p class="src">TRREB Market Watch, October and November 2024, 2025 and 2026 — all TRREB areas, all home types. Listings per sale is active listings divided by that month's sales.</p>
+        <p class="chart__take"><b>What it shows.</b> The shaded gap is new supply that did not sell that month. It was widest in spring and has narrowed since: in November, sales equalled 44% of new listings, the highest share of the year, against 29% in January. Supply is not up. There are fewer homes for sale than a year ago and fewer than a month ago, and sales fell only slightly faster, so the balance is five homes for sale per sale against 4.9 last November. The real shift came between 2024 and 2025, when supply rose 10.6% and sales fell 15.5%.</p>
+        <p class="src">TRREB Market Watch, monthly reports January to November 2026 (chart, figures as first reported each month), and October and November 2024, 2025 and 2026 (table) — all TRREB areas, all home types. For sale per sale is active listings divided by that month's sales.</p>
       </div>
     
       <div class="mpanel mpanel--wide">
         <p class="mpanel__k">The same question for Vaughan</p>
+        
         
         
         
@@ -568,6 +568,7 @@ input[type=range]{width:100%;margin:20px 0 6px;accent-color:var(--eerie);height:
         
         
         
+        
         <div class="tbl-wrap mtable"><table><thead><tr><th>Home type</th><th class="num">Sold</th><th class="num">Average</th><th class="num">Median</th><th class="num">vs Oct average</th><th class="num">Over asking</th></tr></thead><tbody>
           <tr><td>Detached</td><td class="num">97</td><td class="num">$1,525,011</td><td class="num">$1,400,000</td><td class="num">−2.5%</td><td class="num">17.5%</td></tr><tr><td>Semi-Detached</td><td class="num">11</td><td class="num">$1,051,182</td><td class="num">$1,070,000</td><td class="num">+3.8%</td><td class="num">45.5%</td></tr><tr class="subject"><td>Att/Row/Twnhouse</td><td class="num">25</td><td class="num">$992,352</td><td class="num">$980,000</td><td class="num">+0.5%</td><td class="num">24.0%</td></tr><tr><td>Condo Townhouse</td><td class="num">7</td><td class="num">$631,714</td><td class="num">$590,000</td><td class="num">−13.0%</td><td class="num">42.9%</td></tr><tr><td>Condo Apt</td><td class="num">56</td><td class="num">$573,304</td><td class="num">$514,000</td><td class="num">+6.6%</td><td class="num">8.9%</td></tr>
         </tbody></table></div>
@@ -577,6 +578,7 @@ input[type=range]{width:100%;margin:20px 0 6px;accent-color:var(--eerie);height:
     
       <div class="mpanel mpanel--wide">
         <p class="mpanel__k">Your pocket, sale by sale: every two-storey Patterson townhouse of 1,500 to 1,950 sq ft sold since July, and the sale on your street</p>
+        
         
         
         
